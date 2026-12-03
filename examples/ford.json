@@ -255,10 +255,10 @@
    "image": "data/ford/SAMPLEVIN00000001.png",
    "read_at": "2026-12-02T20:05:00Z",
    "position": {
-    "lat": 42.3149,
-    "lon": -83.21,
+    "lat": 42.3223,
+    "lon": -83.1763,
     "at": "2026-11-28T21:10:00Z",
-    "heading": 90
+    "heading": 180
    }
   }
  ]

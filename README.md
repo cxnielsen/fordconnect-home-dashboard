@@ -8,8 +8,8 @@ show.
 The full write-up, with the lessons that cost us time, is at
 [nielsen.net/notes/fordconnect-api-home-car-dashboard.html](https://nielsen.net/notes/fordconnect-api-home-car-dashboard.html).
 
-This is an example of what works for us. It comes as is, with no support,
-and it isn't made or endorsed by Ford. Ford can change the API, so check
+This is an example of what works for us. It comes as is, with no support.
+We aren't affiliated with Ford, and Ford didn't make or endorse this code. Ford can change the API, so check
 its docs before you build on this.
 
 ![Example cars page with two cards, one per car](docs/fleet.jpg)
@@ -27,6 +27,7 @@ isn't in this repo. The scripts here produce the data behind it:
 | `fordconnect_auth.py` | Links one car. Starts a local web server, sends you to Ford's login, trades the code for tokens, and saves a token file named after the VIN. Run it once per car. |
 | `fordconnect_collector.py` | Runs all the time. Every four hours it refreshes each car's token, reads the telemetry and health alerts, converts the units, and writes `ford.json`. It can also write Prometheus metrics. |
 | `examples/ford.json` | Sample output with made-up values. |
+| `examples/map.html` | A one-file map page that puts a pin on each car's last position. |
 | `docker-compose.example.yml` | One way to run the collector. |
 | `fordconnect.env.example` | The two settings the link script needs. |
 
@@ -55,6 +56,36 @@ Both scripts use only Python's standard library. We run them on Python 3.12.
 If the collector runs on another machine, set `COLLECTOR_HOST` (like
 `user@host`) and `COLLECTOR_DIR` before you run the link script. It then
 copies the token file over with `rsync` and restarts the collector.
+
+## The map
+
+![Example map with one pin per car](docs/map.jpg)
+
+`examples/map.html` reads the collector's JSON file and draws one pin per
+car. To try it with the sample data:
+
+```
+cd examples
+python3 -m http.server
+```
+
+Then open `http://localhost:8000/map.html`. To show your own cars, copy the
+page next to your `ford.json`, or change the `FEED` line at the top of its
+script.
+
+How it's set up:
+
+- [Leaflet](https://leafletjs.com/) 1.9.4 draws the map. The page loads it
+  from unpkg with integrity hashes, so the browser refuses a changed file.
+- The map tiles come from [OpenStreetMap](https://www.openstreetmap.org/copyright).
+  Keep the credit line on the map, and read their tile usage policy before
+  you put this on a busy site.
+- Cars parked within about 50 meters of each other share one pin and one
+  label.
+- No API key and no account. The two outside things the page loads are
+  Leaflet and the tiles. Each viewer's browser asks OpenStreetMap for tiles
+  of the area on screen, so that server can tell roughly where your cars
+  are.
 
 ## Settings
 
