@@ -1,0 +1,20 @@
+# One way to run the collector. It reads FORDCONNECT_CLIENT_ID and
+# FORDCONNECT_CLIENT_SECRET from a .env file next to this one.
+services:
+  fordconnect-collector:
+    image: python:3.12-alpine
+    container_name: fordconnect-collector
+    restart: unless-stopped
+    command: ["python", "-u", "/fordconnect_collector.py"]
+    environment:
+      - FORDCONNECT_CLIENT_ID=${FORDCONNECT_CLIENT_ID:-}
+      - FORDCONNECT_CLIENT_SECRET=${FORDCONNECT_CLIENT_SECRET:-}
+      - POLL_SEC=14400
+      # Set TEXTFILE_DIR and mount node_exporter's textfile folder there to
+      # get Prometheus metrics. Leave it out to skip them.
+      # - TEXTFILE_DIR=/textfile
+    volumes:
+      - ./fordconnect_collector.py:/fordconnect_collector.py:ro
+      - ./state/fordconnect:/state   # one <VIN>.json per linked car, from fordconnect_auth.py
+      - ./data:/data                 # ford.json is written here
+      # - /var/lib/prometheus/node-exporter:/textfile

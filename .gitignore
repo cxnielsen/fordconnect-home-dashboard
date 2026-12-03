@@ -1,0 +1,5 @@
+fordconnect.env
+.env
+state/
+data/
+__pycache__/

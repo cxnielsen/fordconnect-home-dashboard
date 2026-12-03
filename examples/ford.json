@@ -1,0 +1,265 @@
+{
+ "generated": "2026-12-02T20:05:00Z",
+ "poll_sec": 14400,
+ "linked": 2,
+ "vehicles": [
+  {
+   "vin": "SAMPLEVIN00000002",
+   "brand": "Ford",
+   "name": "2022 Ford F-350",
+   "linked": "2026-11-01",
+   "link_expires": 1825027200.0,
+   "link_expires_date": "2027-11-01",
+   "odometer_mi": 18312.4,
+   "odometer_at": "2026-12-02T18:40:00Z",
+   "fuel_pct": 64.0,
+   "range_mi": 410.2,
+   "oil_life_pct": 71.0,
+   "oil_key": "oilLifeRemaining",
+   "tires": [
+    {
+     "wheel": "FL",
+     "psi": 62.0,
+     "placard_psi": 60.0,
+     "low": false,
+     "status": "NORMAL",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "wheel": "FR",
+     "psi": 61.5,
+     "placard_psi": 60.0,
+     "low": false,
+     "status": "NORMAL",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "wheel": "RL",
+     "psi": 78.0,
+     "placard_psi": 80.0,
+     "low": false,
+     "status": "NORMAL",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "wheel": "RR",
+     "psi": 77.5,
+     "placard_psi": 80.0,
+     "low": false,
+     "status": "NORMAL",
+     "at": "2026-12-02T18:40:00Z"
+    }
+   ],
+   "battery": {
+    "volts": 12.71,
+    "at": "2026-12-02T18:40:00Z",
+    "soc_pct": 82,
+    "weak": false
+   },
+   "locked": false,
+   "open": [
+    "driver front door"
+   ],
+   "more": [
+    {
+     "group": "Car state",
+     "label": "Gear lever",
+     "value": "park",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Car state",
+     "label": "Ignition",
+     "value": "off",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Car state",
+     "label": "Parking brake",
+     "value": "on",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Doors and windows",
+     "label": "Open",
+     "value": "driver front door",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Doors and windows",
+     "label": "Closed",
+     "value": "rear left door, passenger front door, rear right door, tailgate, hood",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Doors and windows",
+     "label": "Front windows",
+     "value": "passenger closed, driver closed",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Security",
+     "label": "Alarm",
+     "value": "disarmed",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Temperatures",
+     "label": "Engine coolant",
+     "value": "126 °F (52 °C)",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Temperatures",
+     "label": "Outside",
+     "value": "41 °F (5 °C)",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Tires",
+     "label": "Tire pressure system",
+     "value": "normal operation",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Engine and sensors",
+     "label": "Engine speed",
+     "value": "0 rpm",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Engine and sensors",
+     "label": "Speed at the last report",
+     "value": "0 mph",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Car details",
+     "label": "Model year",
+     "value": "2022",
+     "at": "2026-12-02T18:40:00Z"
+    },
+    {
+     "group": "Car details",
+     "label": "Engine type",
+     "value": "combustion",
+     "at": "2026-12-02T18:40:00Z"
+    }
+   ],
+   "telemetry_at": "2026-12-02T18:40:00Z",
+   "alerts": [],
+   "image": "data/ford/SAMPLEVIN00000002.png",
+   "read_at": "2026-12-02T20:05:00Z",
+   "position": {
+    "lat": 42.3149,
+    "lon": -83.21,
+    "at": "2026-12-02T18:40:00Z",
+    "heading": 90
+   }
+  },
+  {
+   "vin": "SAMPLEVIN00000001",
+   "brand": "Ford",
+   "name": "2019 Ford Mustang GT",
+   "linked": "2026-11-01",
+   "link_expires": 1825027200.0,
+   "link_expires_date": "2027-11-01",
+   "odometer_mi": 31512.8,
+   "odometer_at": "2026-11-28T21:10:00Z",
+   "fuel_pct": 48.0,
+   "range_mi": 150.3,
+   "oil_life_pct": 22.0,
+   "oil_key": "oilLifeRemaining",
+   "tires": [
+    {
+     "wheel": "FL",
+     "psi": 32.1,
+     "placard_psi": 32.0,
+     "low": false,
+     "status": "NORMAL",
+     "at": "2026-11-28T21:10:00Z"
+    },
+    {
+     "wheel": "FR",
+     "psi": 31.8,
+     "placard_psi": 32.0,
+     "low": false,
+     "status": "NORMAL",
+     "at": "2026-11-28T21:10:00Z"
+    },
+    {
+     "wheel": "RL",
+     "psi": 31.5,
+     "placard_psi": 32.0,
+     "low": false,
+     "status": "NORMAL",
+     "at": "2026-11-28T21:10:00Z"
+    },
+    {
+     "wheel": "RR",
+     "psi": 26.9,
+     "placard_psi": 32.0,
+     "low": true,
+     "status": "LOW",
+     "at": "2026-11-28T21:10:00Z"
+    }
+   ],
+   "battery": {
+    "volts": 12.52,
+    "at": "2026-11-28T21:10:00Z",
+    "soc_pct": 74,
+    "weak": false
+   },
+   "locked": true,
+   "open": [],
+   "more": [
+    {
+     "group": "Car state",
+     "label": "Gear lever",
+     "value": "park",
+     "at": "2026-11-28T21:10:00Z"
+    },
+    {
+     "group": "Car state",
+     "label": "Ignition",
+     "value": "off",
+     "at": "2026-11-28T21:10:00Z"
+    },
+    {
+     "group": "Security",
+     "label": "Alarm",
+     "value": "armed",
+     "at": "2026-11-28T21:10:00Z"
+    },
+    {
+     "group": "Tires",
+     "label": "Tire pressure system",
+     "value": "low pressure",
+     "at": "2026-11-28T21:10:00Z"
+    },
+    {
+     "group": "Car details",
+     "label": "Model year",
+     "value": "2019",
+     "at": "2026-11-28T21:10:00Z"
+    },
+    {
+     "group": "Car details",
+     "label": "Engine type",
+     "value": "combustion",
+     "at": "2026-11-28T21:10:00Z"
+    }
+   ],
+   "telemetry_at": "2026-11-28T21:10:00Z",
+   "alerts": [],
+   "image": "data/ford/SAMPLEVIN00000001.png",
+   "read_at": "2026-12-02T20:05:00Z",
+   "position": {
+    "lat": 42.3149,
+    "lon": -83.21,
+    "at": "2026-11-28T21:10:00Z",
+    "heading": 90
+   }
+  }
+ ]
+}
