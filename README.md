@@ -9,7 +9,9 @@ The full write-up, with the lessons that cost us time, is at
 [nielsen.net/notes/fordconnect-api-home-car-dashboard.html](https://nielsen.net/notes/fordconnect-api-home-car-dashboard.html).
 
 This is an example of what works for us. It comes as is, with no support.
-We aren't affiliated with Ford, and Ford didn't make or endorse this code. Ford can change the API, so check
+We aren't affiliated with Ford, and Ford didn't make or endorse this code.
+We're glad Ford gives owners this access, and we haven't paid anything for
+it. Ford can change the API, so check
 its docs before you build on this.
 
 ![Example cars page with two cards, one per car](docs/fleet.jpg)
@@ -110,6 +112,9 @@ Collector:
 
 ## Good to know
 
+- It's for your own cars. Each one needs its owner's Ford sign-in before
+  Ford shares anything.
+- Tested in November 2026 on two US cars with a US Ford account.
 - Read only. The scripts never send a car a command.
 - Ford limits how often you can ask about each car. We hit the limit at
   about a dozen calls an hour, so don't test calls by hand while the
